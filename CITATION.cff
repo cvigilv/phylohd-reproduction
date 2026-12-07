@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+type: software
+title: "PhyloHD: code to reproduce 'Alignment-free, multimodal phylogenetic reconstruction with hyperdimensional computing'"
+authors:
+  - family-names: Vigil-Vásquez
+    given-names: Carlos
+    orcid: "https://orcid.org/0000-0001-8523-6159"
+    affiliation: "Univ. Lille, CNRS, Inserm, CHU Lille, Institut Pasteur Lille, U1019 - UMR 9017 - CIIL - Center for Infection and Immunity of Lille, F-59000 Lille, France"
+  - family-names: Stock
+    given-names: Michiel
+    orcid: "https://orcid.org/0000-0003-0903-6061"
+    affiliation: "KERMIT Research Unit, Department of Data Analysis and Mathematical Modelling, Ghent University, Ghent, Belgium"
+  - family-names: Devos
+    given-names: Damien
+    orcid: "https://orcid.org/0000-0002-9453-4753"
+    affiliation: "Univ. Lille, CNRS, Inserm, CHU Lille, Institut Pasteur Lille, U1019 - UMR 9017 - CIIL - Center for Infection and Immunity of Lille, F-59000 Lille, France"
+repository-code: "https://github.com/cvigilv/phylohd-reproduction"
+license: MIT
+keywords:
+  - phylogenetics
+  - hyperdimensional computing
+  - vector symbolic architectures
+  - alignment-free
+  - ribosome
+preferred-citation:
+  type: article
+  title: "Alignment-free, multimodal phylogenetic reconstruction with hyperdimensional computing"
+  year: 2026
+  authors:
+    - family-names: Vigil-Vásquez
+      given-names: Carlos
+      orcid: "https://orcid.org/0000-0001-8523-6159"
+    - family-names: Stock
+      given-names: Michiel
+      orcid: "https://orcid.org/0000-0003-0903-6061"
+    - family-names: Devos
+      given-names: Damien
+      orcid: "https://orcid.org/0000-0002-9453-4753"
+references:
+  - type: dataset
+    title: "Data for 'Alignment-free, multimodal phylogenetic reconstruction with hyperdimensional computing'"
+    authors:
+      - family-names: Vigil-Vásquez
+        given-names: Carlos
+      - family-names: Stock
+        given-names: Michiel
+      - family-names: Devos
+        given-names: Damien
+    doi: 10.5281/zenodo.24942648
+    url: "https://doi.org/10.5281/zenodo.24942648"
+    license: CC-BY-4.0
